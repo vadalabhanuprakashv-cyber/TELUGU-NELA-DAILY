@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>తెలుగు నేల | Telugu Nela</title>
+<meta name="description"
+content="తెలుగు నేల - తెలంగాణ, హైదరాబాద్ మరియు జిల్లాల తాజా వార్తలు">
+<style>
+*{
+  box-sizing:border-box;
+}
+body{
+  margin:0;
+  background:#f3f4f6;
+  color:#171717;
+  font-family:"Noto Sans Telugu","Nirmala UI",Arial,sans-serif;
+}
+/* TOP BAR */
+.topbar{
+  background:#111;
+  color:white;
+  padding:8px 5%;
+  font-size:13px;
+}
+/* HEADER */
+header{
+  background:white;
+  padding:15px 5%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-bottom:1px solid #ddd;
+}
+.logo{
+  width:430px;
+  max-width:100%;
+  height:auto;
+  display:block;
+}
+.date{
+  color:#666;
+  font-size:14px;
+}
+/* NAVIGATION */
+nav{
+  background:#b00000;
+  display:flex;
+  gap:22px;
+  padding:13px 5%;
+  overflow-x:auto;
+  white-space:nowrap;
+}
+nav a{
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+}
+/* MAIN */
+.container{
+  max-width:1200px;
+  margin:22px auto;
+  padding:0 16px;
+}
+/* BREAKING */
+.breaking{
+  background:white;
+  border-left:5px solid #b00000;
+  padding:14px 18px;
+  margin-bottom:20px;
+}
+.breaking strong{
+  color:#b00000;
+  margin-right:15px;
+}
+/* GRID */
+.main-grid{
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:20px;
+}
+/* HERO */
+.hero{
+  background:white;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 2px 10px #00000015;
+}
+.hero-image{
+  height:320px;
+  background:
+    linear-gradient(135deg,#222,#777);
+  display:flex;
+  align-items:flex-end;
+  padding:25px;
+  color:white;
+  font-size:30px;
+  font-weight:900;
+}
+.hero-content{
+  padding:20px;
+}
+.category{
+  color:#b00000;
+  font-size:13px;
+  font-weight:bold;
+}
+.hero-content h1{
+  margin:7px 0;
+  font-size:28px;
+}
+/* SIDE */
+.sidebar{
+  background:white;
+  border-radius:10px;
+  padding:20px;
+  box-shadow:0 2px 10px #00000015;
+}
+.sidebar h2{
+  margin-top:0;
+  border-bottom:3px solid #b00000;
+  padding-bottom:8px;
+}
+.sidebar li{
+  padding:12px 0;
+  border-bottom:1px solid #eee;
+}
+/* SECTION */
+.section{
+  margin-top:30px;
+}
+.section-title{
+  border-left:5px solid #b00000;
+  padding-left:10px;
+}
+/* NEWS CARDS */
+.news-card{
+  display:flex;
+  background:white;
+  margin-bottom:15px;
+  border-radius:8px;
+  overflow:hidden;
+  box-shadow:0 2px 8px #00000012;
+}
+.news-image{
+  width:160px;
+  min-height:120px;
+  background:#ddd;
+}
+.news-content{
+  padding:15px;
+}
+.news-content h3{
+  margin:5px 0;
+}
+/* CATEGORY CARDS */
+.category-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+}
+.category-card{
+  background:white;
+  padding:20px;
+  border-radius:9px;
+  box-shadow:0 2px 8px #00000012;
+}
+.category-card h3{
+  margin:7px 0;
+}
+/* FOOTER */
+footer{
+  background:#111;
+  color:#ccc;
+  margin-top:40px;
+  padding:35px 5%;
+}
+.footer-grid{
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  gap:25px;
+}
+footer h3{
+  color:white;
+}
+/* MOBILE */
+@media(max-width:800px){
+  header{
+    display:block;
+  }
+  .logo{
+    width:100%;
+    max-height:100px;
+    object-fit:contain;
+    object-position:left center;
+  }
+  .date{
+    margin-top:8px;
+  }
+  .main-grid{
+    grid-template-columns:1fr;
+  }
+  .category-grid{
+    grid-template-columns:1fr;
+  }
+  .hero-image{
+    height:240px;
+    font-size:23px;
+  }
+  .footer-grid{
+    grid-template-columns:1fr;
+  }
+  .news-image{
+    width:110px;
+  }
+}
+</style>
+</head>
+<body>
+<!-- TOP BAR -->
+<div class="topbar">
+తెలంగాణ • హైదరాబాద్ • బ్రేకింగ్ న్యూస్ • తాజా అప్‌డేట్స్
+</div>
+<!-- HEADER -->
+<header>
+<img
+class="logo"
+src="telugu-nela-logo.jpeg"
+alt="తెలుగు నేల - Telugu Nela">
+<div class="date">
+20 ఆగస్టు 2026
+</div>
+</header>
+<!-- NAVIGATION -->
+<nav>
+<a href="#">హోమ్</a>
+<a href="#">తెలంగాణ</a>
+<a href="#">హైదరాబాద్</a>
+<a href="#">జిల్లాలు</a>
+<a href="#">రాజకీయాలు</a>
+<a href="#">క్రైమ్</a>
+<a href="#">విద్య</a>
+<a href="#">బిజినెస్</a>
+<a href="#">వీడియోలు</a>
+</nav>
+<main class="container">
+<!-- BREAKING NEWS -->
+<div class="breaking">
+<strong>బ్రేకింగ్</strong>
+తెలంగాణలో తాజా పరిణామాలు, ప్రజా సమస్యలు మరియు ముఖ్య వార్తలు — తెలుగు నేలతో ఎప్పటికప్పుడు తెలుసుకోండి.
+</div>
+<!-- MAIN AREA -->
+<div class="main-grid">
+<section>
+<!-- HERO -->
+<div class="hero">
+<div class="hero-image">
+తెలంగాణ తాజా వార్తలు — ముఖ్యాంశాలు ఇక్కడ
+</div>
+<div class="hero-content">
+<div class="category">
+TOP NEWS
+</div>
+<h1>
+తెలంగాణలో నేటి ప్రధాన వార్తలు
+</h1>
+<p>
+రాష్ట్రం, హైదరాబాద్ మరియు జిల్లాల నుంచి తాజా సమాచారం.
+</p>
+</div>
+</div>
+<!-- LATEST NEWS -->
+<div class="section">
+<h2 class="section-title">
+తాజా వార్తలు
+</h2>
+<div class="news-card">
+<div class="news-image"></div>
+<div class="news-content">
+<div class="category">
+తెలంగాణ
+</div>
+<h3>
+రాష్ట్రంలో కీలక పరిణామాలపై అధికారుల సమీక్ష
+</h3>
+<p>
+ప్రజా ప్రయోజనాలకు సంబంధించిన తాజా సమాచారం.
+</p>
+</div>
+</div>
+<div class="news-card">
+<div class="news-image"></div>
+<div class="news-content">
+<div class="category">
+హైదరాబాద్
+</div>
+<h3>
+నగరంలో అభివృద్ధి పనులపై కొత్త నిర్ణయాలు
+</h3>
+<p>
+హైదరాబాద్ నుంచి ముఖ్యమైన అప్‌డేట్.
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- SIDEBAR -->
+<aside class="sidebar">
+<h2>
+ముఖ్యాంశాలు
+</h2>
+<ol>
+<li>తెలంగాణ తాజా రాజకీయ పరిణామాలు</li>
+<li>హైదరాబాద్ నగర వార్తలు</li>
+<li>విద్యార్థులకు ముఖ్యమైన అప్‌డేట్స్</li>
+<li>జిల్లాల నుంచి ప్రత్యేక కథనాలు</li>
+<li>ప్రజా సమస్యలపై ప్రత్యేక రిపోర్టులు</li>
+</ol>
+</aside>
+</div>
+<!-- CATEGORIES -->
+<div class="section">
+<h2 class="section-title">
+కేటగిరీలు
+</h2>
+<div class="category-grid">
+<div class="category-card">
+<div class="category">
+POLITICS
+</div>
+<h3>
+రాజకీయాలు
+</h3>
+<p>
+తెలంగాణ రాజకీయాలపై తాజా వార్తలు, విశ్లేషణలు.
+</p>
+</div>
+<div class="category-card">
+<div class="category">
+EDUCATION
+</div>
+<h3>
+విద్య
+</h3>
+<p>
+పరీక్షలు, ఫలితాలు, ఉద్యోగాలు మరియు విద్యా సమాచారం.
+</p>
+</div>
+<div class="category-card">
+<div class="category">
+CRIME
+</div>
+<h3>
+క్రైమ్
+</h3>
+<p>
+హైదరాబాద్ మరియు తెలంగాణలో ముఖ్యమైన క్రైమ్ అప్‌డేట్స్.
+</p>
+</div>
+</div>
+</div>
+</main>
+<!-- FOOTER -->
+<footer>
+<div class="footer-grid">
+<div>
+<h3>
+తెలుగు నేల
+</h3>
+<p>
+ప్రజల గొంతుకగా నిజమైన, బాధ్యతాయుతమైన వార్తలను అందించే డిజిటల్ న్యూస్ ప్లాట్‌ఫారమ్.
+</p>
+</div>
+<div>
+<h3>
+త్వరిత లింకులు
+</h3>
+<p>
+About Us<br>
+Editorial Policy<br>
+Privacy Policy<br>
+Terms & Conditions
+</p>
+</div>
+<div>
+<h3>
+సంప్రదించండి
+</h3>
+<p>
+Telugu Nela News<br>
+YouTube: Telugu Nela
+</p>
+</div>
+</div>
+</footer>
+</body>
+</html>
